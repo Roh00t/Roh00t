@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&random=false&width=680&lines=MSc+Enterprise+AI+%40+NTU+(2026+%E2%80%93+2027);Embodied+AI+Intern+%40+Jiwa+Robotics+(Dec+2026+%E2%80%93+May+2027);Killswitch+%E2%80%94+Track+First%2C+Mount+Anything+(Counter-UAS);PES+Progress+%E2%80%94+Computer-Vision+IPPT+Trainer;1st+Place+%E2%80%94+Learn+to+Hack%3A+MATLAB+Edition+2026;Ex-Security+Analyst+%40+Singtel+SOC+(2025+%E2%80%93+2026);CTF+Competitor+%7C+7x+Hackathon+Team+Lead;Building%3A+Killswitch+%E2%80%A2+PES+Progress" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&random=false&width=680&lines=MSc+Enterprise+AI+%40+NTU+(2026+%E2%80%93+2027);Embodied+AI+Intern+%40+Jiwa+Robotics+(Dec+2026+%E2%80%93+May+2027);Building+Solvita+Care%3A+Mutual%2C+Eldercare+SOS%2C+Physical+Exercise;1st+Place+%E2%80%94+Learn+to+Hack%3A+MATLAB+Edition+2026;Ex-Security+Analyst+%40+Singtel+SOC+(2025+%E2%80%93+2026);CTF+Competitor+%7C+7x+Hackathon+Team+Lead;Focused+on+Embodied+AI+%26+Preventive+Care" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Production_AI-Singtel_SOC-22C55E?style=flat-square"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/SDTH_2026-Killswitch_🛰️-38BDF8?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Solvita_Care-3_Products-38BDF8?style=flat-square"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Embodied_AI-Jiwa_Robotics_🤖-A78BFA?style=flat-square"/>
 </p>
@@ -57,8 +57,8 @@ Location  : Singapore
 Current   : NTU MSc in Enterprise AI (2026 – 2027)
 Internship: Jiwa Robotics — Embodied AI Intern (Dec 2026 – May 2027)
 Prev      : Singtel SOC (Security Analyst, Sept 2025 – June 2026)
-Building  : Killswitch (counter-UAS tracking brain) | Physical Exercise Systems (OpenCV fitness trainer)
-Volunteer : ReFurbish @ Better.sg — security review for a furniture-donation matching platform
+Building  : Solvita Care — Mutual | Eldercare SOS | Physical Exercise System
+Focus     : Jiwa Robotics internship — embodied AI, robot learning, ROS 2
 Shipped   : ClauseGuard | Gavin-AI | PES | EDDA | Retrofit Radar (hackathon, 1st place)
 Learning  : Embodied AI — LeRobot, VLA models (AgiBot GO-1), imitation learning, ROS 2
 Exploring : Voice AI for ageing-in-place | Tennis match-analysis CV
@@ -73,9 +73,7 @@ Interests : Security × AI | Embodied AI & robotics | Healthcare tech | CTF | Te
 | When | What |
 |------|------|
 | **Now** | MSc in Enterprise AI @ NTU — agentic AI, AI-driven cybersecurity, enterprise automation |
-| **Now** | **Killswitch** — building a tracking-first counter-UAS prototype as an independent startup; NTU GET Innovation Grant application submitted |
-| **Now** | **Physical Exercise System** — free tier in build, waitlist open, recruiting IPPT-cleared pilot users (NSFs, NSmen, Regulars) |
-| **Now** | **ReFurbish** (Better.sg, volunteer) — reviewing the Firebase access rules and data model of a furniture-donation matching platform before it handles real household data |
+| **Now** | **Solvita Care** — developing a three-product portfolio: Mutual, Eldercare SOS, and the Physical Exercise System |
 | **Dec 2026 – May 2027** | **Embodied AI Intern @ Jiwa Robotics** — ML model training, data collection & cleaning, robot "neural brain", ROS 2 / Open RMF |
 | **Dec 2026 – Jan 2027** | AWS Solutions Architect – Associate · Claude Certified Architect – Foundations |
 | **2027** | MSc completion |
@@ -122,9 +120,7 @@ Interests : Security × AI | Embodied AI & robotics | Healthcare tech | CTF | Te
 
 | | Project | Description | Stack | Status |
 |--|---------|-------------|-------|--------|
-| 🛰️ | **[Killswitch](https://kill-switch-website.vercel.app/)** | Counter-UAS targeting *brain* — detect → track → predict → aim → human gate — built "track first, mount anything": the tracking stack is the product, effectors are modular. Runs today on a webcam, an ESP32 and a ~$200 gimbal, designed to re-host without a rewrite. Firmware-enforced safety (deadman timer, burn ceiling, checksummed arming). Started at SDTH 2026, now an independent team of four; I lead and own software & safety, including the detection / tracking / prediction stack | Python, YOLOv11, ByteTrack, Kalman, ESP32/C++, MQTT | 🏆 SDTH 2026 → 🚀 Building as startup |
-| 💪 | **[PES](https://physical-exercise-system.vercel.app/index.html)** | Computer-vision IPPT trainer — camera rep counting for push-ups and sit-ups, 60-second test mode with voice cues, GPS lap tracker for the 2.4 km run, AI coach. Fully client-side, no video leaves the device. Spiritual successor to SETS; now being built out as a product | MediaPipe, JS, Web APIs | ✅ Live → 🚀 Building as startup |
-| 🛋️ | **ReFurbish** (Better.sg) | Volunteer tech-for-good platform matching donated furniture and appliances with households in need, replacing coordination over social-worker WhatsApp groups. Team project; I cover security — threat-modelling the Firebase setup and reviewing access rules and how sensitive household data is stored, before real data goes in | React, Firebase (Auth, Firestore, Storage) | 🔍 MVP in build · security review in progress |
+| 🌱 | **[Solvita Care](https://roh00t.github.io/Solvita/)** | A preventive health and human-safety portfolio with three products: **Mutual** — a proposed grief and distress companion designed to connect young people with human support (pre-prototype); **Eldercare SOS** — a smartphone-free emergency alert system for solo-living seniors (hardware prototype); **Physical Exercise System** — an on-device browser app for push-up and sit-up rep counting, timed tests, and 2.4 km run tracking (live, Gate 1 demand validation) | MediaPipe, JavaScript, 433 MHz, 4G LTE | Portfolio in development |
 | 🤖 | **[Gavin-AI](https://roh00t.github.io/Gavin-AI/)** | Self-hosted multi-tenant AI agent workspace — run isolated agent environments with profiles, tools, and channels per tenant | Python, AI Agents, Multi-tenant | ✅ Live |
 | 📜 | **[ClauseGuard](https://clausegaurd-hm9g.onrender.com/)** | AI employment contract analyser — clause-level risk scoring on Singapore employment contracts, built at AIForge SMU 2026 | FastAPI, Supabase, TokenRouter | ✅ Live |
 | ✈️ | **[Flight Disruption Negotiator](https://acasiahackathon.vercel.app/)** | Multi-agent system where ATC, Pilot and Ground agents negotiate flight disruptions, grounded in 2015 US DOT delay data — Airbus AI & Aerospace track, Autonomous SG 2026 ([code](https://github.com/Roh00t/Acasia_Hackathon)) | AI Agents, Vercel | 🏆 Hackathon - ✅ Live |
@@ -206,7 +202,7 @@ Led 10-person team deploying NGEMR and Electronic Collection Modules for hospita
 |------|-------|---------|---------------|
 | 2026 | Autonomous SG (Acacia Hackathon Society, NUS) — Airbus AI & Aerospace track | Multi-agent flight disruption negotiator | Team of 3 |
 | 2026 | Learn to Hack: MATLAB Edition (NTU) | Retrofit Radar — building energy prediction | Team of 3 · 🥇 1st place |
-| 2026 | Singapore Defence Tech Hackathon (SDTH) | Killswitch — Counter-UAS targeting brain | Team Lead |
+| 2026 | Singapore Defence Tech Hackathon (SDTH) | — | Team Lead |
 | 2026 | SupCareers × OpenAI Hackathon | Gavin-AI · EDDA | Team Lead |
 | 2026 | AIForge Hackathon SMU | ClauseGuard | Team Lead |
 | 2025 | SGHackitRx Hackathon | — | Team Lead |
